@@ -34,7 +34,7 @@ export default function Contact() {
       </p>
       <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
         <Pill href="mailto:elujuloomotola@gmail.com" primary>elujuloomotola@gmail.com</Pill>
-        <Pill href="https://www.linkedin.com/in/omotolaelujulo">LinkedIn</Pill>
+        <Pill href="https://www.linkedin.com/in/omotola-elujulo/">LinkedIn</Pill>
       </div>
       <footer style={{ marginTop: 80, paddingTop: 32, borderTop: '1px solid var(--border)', fontSize: 12, color: 'var(--faint)' }}>
         Omotola Elujulo &middot; 2025

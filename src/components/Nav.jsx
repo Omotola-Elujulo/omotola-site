@@ -29,7 +29,7 @@ const socialLinks = [
     ),
   },
   {
-    href: 'https://www.linkedin.com/in/omotolaelujulo',
+    href: 'https://www.linkedin.com/in/omotola-elujulo/',
     label: 'LinkedIn',
     icon: (
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
