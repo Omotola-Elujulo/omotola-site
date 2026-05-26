@@ -37,7 +37,7 @@ export default function Contact() {
         <Pill href="https://www.linkedin.com/in/omotola-elujulo/">LinkedIn</Pill>
       </div>
       <footer style={{ marginTop: 80, paddingTop: 32, borderTop: '1px solid var(--border)', fontSize: 12, color: 'var(--faint)' }}>
-        Omotola Elujulo &middot; 2025
+        Omotola Elujulo &middot; 2026
       </footer>
     </Section>
   );
